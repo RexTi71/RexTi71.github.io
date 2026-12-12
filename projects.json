@@ -16,7 +16,12 @@
     },
     {
         "title": "winsock-http-server",
-        "desc": "Is a personal implementation of an HTTP server in C++ for learning purposes using the winsock2 library that runs natively on a Windows machine. It responds to basic HTTP requests like:",
+        "desc": "Is a personal implementation of an HTTP server in C++ for learning purposes using the winsock2 library that runs natively on a Windows machine. It responds to basic HTTP requests.",
         "url": "https://github.com/RexTi71/winsock-http-server"
+    },
+    {
+        "title": "microservices-shop",
+        "desc": "Small online shop backend using microservice architecture for learning purposes.",
+        "url": "https://github.com/RexTi71/microservices-shop"
     }
 ]
